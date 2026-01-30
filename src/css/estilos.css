@@ -1,0 +1,173 @@
+@import url("modal.css");
+@import url("carrossel.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "noto serif" serif;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+.cabecalho img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background-color: #ffffff;
+  gap: 15px;
+}
+
+.cabecalho #date-span {
+  background-color: rgb(88, 172, 5);
+  padding: 5px;
+  border-radius: 5px;
+  color: #ffffff;
+  position: relative;
+  right: 10%;
+  font-size: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.cabecalho .btn-add {
+  display: flex;
+  position: relative;
+  right: 5%;
+  gap: 2px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.cabecalho h1 {
+  margin-right: 58%;
+}
+
+.cabecalho button {
+  background-color: #ffffff;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cabecalho button:hover {
+  background-color: #e6daae;
+}
+
+.cabecalho p {
+  font-size: 20px;
+}
+
+.link {
+  display: flex;
+  justify-content: space-between;
+  margin: 55px 35%;
+}
+
+.link a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #000000;
+}
+
+.menu-title h1 {
+  text-align: center;
+  margin: 5%;
+  font-size: 30px;
+}
+
+.menu-title a {
+  text-decoration: none;
+  font-size: 30px;
+  color: #000000;
+  margin: 5%;
+}
+
+.menu-informacoes img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+}
+
+.item {
+  background-color: #ffffff;
+  display: flex;
+  padding: 15px;
+  gap: 15px;
+  margin: 10px;
+  width: 40%;
+  border-radius: 10px;
+  color: #000000;
+  font-size: 18px;
+  /* box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1); */
+  border: solid #555555;
+}
+
+.item p {
+  margin: 5px;
+}
+
+.menu-informacoes {
+  margin: 5%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.add-to-cart-btn{
+ background-color:  #ffffff;
+}
+
+.price-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.price-action button {
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.price-action span {
+  font-weight: 600;
+}
+
+footer{
+  background-color: #683f19;
+  padding: 50px;
+}
+
+#footer_items {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8% 24px 8%;
+  align-items: center;
+}
+
+#copyright {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+footer a {
+  background-color: #ffffff;
+  padding: 5px;
+  border-radius: 5px;
+  color: #000000;
+}
